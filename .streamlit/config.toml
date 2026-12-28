@@ -1,0 +1,57 @@
+# Inkprint theme: light and dark palettes. Follows the system setting; switch under ⋮ → Settings.
+# Fonts are Streamlit's bundled defaults, so the app works offline.
+[theme]
+baseRadius = "12px"
+buttonRadius = "10px"
+showSidebarBorder = false
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+metricValueFontWeight = 650
+
+[theme.light]
+primaryColor = "#4F55D9"
+backgroundColor = "#F7F8FC"
+secondaryBackgroundColor = "#ECEFF8"
+textColor = "#141A33"
+borderColor = "#D5DAEC"
+linkColor = "#3D43C4"
+codeBackgroundColor = "#ECEFF8"
+greenColor = "#15803D"
+orangeColor = "#B45309"
+redColor = "#B91C1C"
+violetColor = "#6D28D9"
+
+[theme.light.sidebar]
+backgroundColor = "#EEF0F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#141A33"
+borderColor = "#D5DAEC"
+primaryColor = "#4F55D9"
+linkColor = "#3D43C4"
+codeBackgroundColor = "#FFFFFF"
+codeTextColor = "#141A33"
+
+[theme.dark]
+primaryColor = "#5B61E8"
+backgroundColor = "#0B1022"
+secondaryBackgroundColor = "#161D3A"
+textColor = "#E6E9F5"
+borderColor = "#27305A"
+linkColor = "#A5B4FC"
+codeBackgroundColor = "#111833"
+greenColor = "#4ADE80"
+orangeColor = "#FBBF24"
+redColor = "#F87171"
+violetColor = "#C4B5FD"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F1530"
+secondaryBackgroundColor = "#1A2247"
+textColor = "#E6E9F5"
+borderColor = "#27305A"
+primaryColor = "#5B61E8"
+linkColor = "#A5B4FC"
+codeBackgroundColor = "#1A2247"
+codeTextColor = "#E6E9F5"
+
+[client]
+toolbarMode = "viewer"   # shows the ⋮ menu with Settings → theme (light / dark / system)

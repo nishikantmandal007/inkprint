@@ -1,0 +1,46 @@
+{
+  "dataset": "RAID train (liamdugan/raid), attack=none; models gpt4, chatgpt, llama-chat, mistral-chat, cohere-chat, mpt-chat",
+  "features": [
+    "binoculars",
+    "fast_detectgpt_per_token",
+    "log_perplexity",
+    "gltr_top10"
+  ],
+  "mean": [
+    0.9566043956043956,
+    0.04432201568002513,
+    2.672077322982409,
+    0.7808461538461535
+  ],
+  "std": [
+    0.11963401194206133,
+    0.13873903335835114,
+    0.899033322406727,
+    0.11687881708761387
+  ],
+  "weights": [
+    -0.48829466827372525,
+    0.25639828754785154,
+    -0.4947580657960534,
+    0.6410640523808191
+  ],
+  "bias": -0.05632022278989155,
+  "bands": {
+    "likely_ai": 0.8,
+    "likely_human": 0.2
+  },
+  "held_out": {
+    "n_train": 182,
+    "n_test_human": 65,
+    "n_test_ai": 57,
+    "n_paraphrase": 36,
+    "auroc": 0.926,
+    "accuracy_at_0.5": 0.836,
+    "human_flagged_likely_ai": 0.0,
+    "ai_flagged_likely_ai": 0.456,
+    "ai_flagged_likely_human": 0.035,
+    "human_flagged_likely_human": 0.308,
+    "paraphrased_ai_flagged_likely_ai": 0.417,
+    "inconclusive_share": 0.607
+  }
+}

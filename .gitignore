@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+*.pyc
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit
+.calibration_cache.json
+
+*.app/
+.gstack/
+.DS_Store
+.claude/
+.agents/
