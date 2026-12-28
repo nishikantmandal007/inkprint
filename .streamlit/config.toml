@@ -54,4 +54,4 @@ codeBackgroundColor = "#1A2247"
 codeTextColor = "#E6E9F5"
 
 [client]
-toolbarMode = "viewer"   # shows the ⋮ menu with Settings → theme (light / dark / system)
+toolbarMode = "viewer"   # shows the ⋮ menu with the Light / Dark / System switch

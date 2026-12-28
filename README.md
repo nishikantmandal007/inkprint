@@ -27,10 +27,10 @@
 ## See it in action
 
 <p align="center">
-  <img src="assets/demo.gif" width="820" alt="Demo: paste text, click Analyse, an animated fingerprint scans while models run, then the verdict, signal cards and word heatmap appear, first in light mode and then in dark mode">
+  <img src="assets/demo.gif" width="820" alt="Demo: the cursor clicks into the text box and types an abstract, clicks Analyse, a fingerprint animation scans, the camera zooms into the 93% Likely AI-written verdict and the four signals, opens the word heatmap, then switches to dark mode from the menu">
 </p>
 
-Paste text → click **Analyse** → a fingerprint scans while the models run → verdict, signals and a word-by-word heatmap. Shown in light mode, then dark mode. ([MP4 version](assets/demo.mp4))
+Paste text → click **Analyse** → a fingerprint scans while the models run → verdict, signals and a word-by-word heatmap → one-click switch to dark mode. ([Watch in 1080p](assets/demo.mp4))
 
 ---
 
@@ -116,7 +116,7 @@ This prints every signal side by side, the AI probability and verdict for each d
 
 **Why does it download models?** Inkprint detects AI text by measuring how *predictable* each word is to a language model, the same kind of model that writes AI text. AI writing tends to pick the words a model expects; people surprise it more. The two small Qwen models (about 1 GB each, downloaded once to `~/.cache/huggingface`) are the measuring instruments. They only read your text and never generate or send anything. After the first download, Inkprint works fully offline.
 
-**Light and dark mode:** Inkprint follows your system setting. To switch, open the **⋮ menu (top right) → Settings → Choose app theme**.
+**Light and dark mode:** Inkprint follows your system setting. To switch, open the **⋮ menu (top right)** and pick **Light**, **Dark** or **System**.
 
 Everything runs **locally** (Apple-silicon GPU, CUDA or CPU). Your text never leaves your computer.
 

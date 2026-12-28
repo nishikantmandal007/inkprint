@@ -46,7 +46,7 @@ with st.sidebar:
     max_tokens = st.slider("Window size (tokens)", 128, 1024, 512, 64)
     st.caption("Bigger pairs (Qwen2.5-1.5B / -Instruct, Llama-3-8B / -Instruct) detect better but need more RAM. "
                "The verdict is calibrated for the default pair; rerun `calibrate.py` after changing models.")
-    st.caption(":material/contrast: Light or dark mode: open the ⋮ menu (top right) → Settings.")
+    st.caption(":material/contrast: Light or dark mode: ⋮ menu (top right) → Light, Dark or System.")
 
 with st.container(border=True):
     pasted = st.text_area("Text to analyse", height=220, placeholder="Paste an essay, email or article…")
