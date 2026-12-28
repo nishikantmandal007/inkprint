@@ -30,7 +30,7 @@
   <img src="assets/demo.gif" width="820" alt="Demo: the cursor clicks into the text box and types an abstract, clicks Analyse, a fingerprint animation scans, the camera zooms into the 93% Likely AI-written verdict and the four signals, opens the word heatmap, then switches to dark mode from the menu">
 </p>
 
-Paste text → click **Analyse** → a fingerprint scans while the models run → verdict, signals and a word-by-word heatmap → one-click switch to dark mode. ([Watch in 1080p](assets/demo.mp4))
+Paste text → click **Analyse** → a fingerprint scans while the models run → verdict, signals and a word-by-word heatmap → one-click switch to dark mode. ([Watch in 1080p with sound](assets/demo.mp4))
 
 ---
 
